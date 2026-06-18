@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223662827518",
+    "project_id": "chipbook-bbf53",
+    "storage_bucket": "chipbook-bbf53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223662827518:android:6231a83f77d502278782af",
+        "android_client_info": {
+          "package_name": "com.example.chipbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlUjUyVYZfqaflWdpPUyOaoGHcIoxozto"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
